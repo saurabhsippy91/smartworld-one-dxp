@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saurabhsippy91.github.io/smartworld-one-dxp/sitemap.xml
